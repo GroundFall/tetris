@@ -59,7 +59,7 @@ body {
   height: auto;
   aspect-ratio: 1 / 2;
   background: #000;
-  border: 3px solid #374151;
+  border: 3px solid #e5e7eb;
   border-radius: 4px;
   touch-action: none;
 }
