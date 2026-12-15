@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>TETRIS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrap">
+    <div class="title-area">TETRIS</div>
+
+    <div class="next-area panel">
+      <h2>NEXT</h2>
+      <canvas id="next" width="80" height="80"></canvas>
+    </div>
+
+    <div class="hold-area panel">
+      <h2>HOLD</h2>
+      <canvas id="hold" width="80" height="80"></canvas>
+    </div>
+
+    <div class="score-area panel">
+      <div class="score-row"><span>SCORE</span><span id="score">0</span></div>
+      <div class="score-row"><span>LEVEL</span><span id="level">1</span></div>
+      <div class="score-row"><span>LINES</span><span id="lines">0</span></div>
+    </div>
+
+    <div class="help-area panel help">
+      <p>← → : 移動</p>
+      <p>↓ : ソフトドロップ</p>
+      <p>↑ : ハードドロップ</p>
+      <p>F : 右回転</p>
+      <p>S : 左回転</p>
+      <p>E : ホールド</p>
+      <p>Space : 一時停止</p>
+    </div>
+
+    <div class="board-area">
+      <canvas id="board" width="300" height="600"></canvas>
+    </div>
+
+    <div class="controls-area">
+      <div class="pad dpad">
+        <button id="btn-harddrop" class="pad-btn pos-up" aria-label="ハードドロップ">▲</button>
+        <button id="btn-left" class="pad-btn pos-left" aria-label="左移動">◀</button>
+        <button id="btn-right" class="pad-btn pos-right" aria-label="右移動">▶</button>
+        <button id="btn-softdrop" class="pad-btn pos-down" aria-label="ソフトドロップ">▼</button>
+      </div>
+      <div class="pad circle-pad">
+        <button id="btn-hold" class="pad-btn circle-btn pos-up" aria-label="ホールド">H</button>
+        <button id="btn-rotate-left" class="pad-btn circle-btn pos-left" aria-label="左回転">⟲</button>
+        <button id="btn-rotate-right" class="pad-btn circle-btn pos-right" aria-label="右回転">⟳</button>
+        <button id="btn-pause" class="pad-btn circle-btn pos-down" aria-label="一時停止">❚❚</button>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+      <div id="overlay-text"></div>
+      <div class="overlay-buttons">
+        <button id="continue-btn">CONTINUE</button>
+        <button id="restart-btn">NEW GAME</button>
+      </div>
+    </div>
+  </div>
+<script src="game.js"></script>
+</body>
+</html>
